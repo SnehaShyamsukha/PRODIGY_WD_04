@@ -1,0 +1,228 @@
+body {
+  margin: 0;
+  text-align: center;
+  font-family: 'Merriweather', serif;
+  background-color: #fdfdfd;
+}
+
+h1 {
+  font-family: 'Sacramento', cursive;
+  font-size: 7rem;
+  margin: 0;
+  color: #66bfbf;
+}
+
+h2 {
+  font-size: 3.5rem;
+  font-weight: normal;
+  color: #66bfbf;
+}
+
+h3 {
+  color: #11999e;
+  font-size: 1.5rem;
+}
+
+p {
+  line-height: 2;
+  color: #40514e;
+}
+
+hr {
+  border:#c0c0c0 6px;
+  border-bottom: none;
+  width: 5%;
+  margin: 50px auto;
+}
+
+.top-container {
+  position: relative;
+  padding-top: 0;   
+}
+
+.rainbow-container {
+  width: 100%;
+  position: relative;
+  display: inline-block;
+  background-size: cover;
+  text-align: center; 
+}
+
+.rainbow {
+  width: 100%;       
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  max-width: none;  
+}
+
+.title-text {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.pro {
+  text-decoration: underline;
+}
+
+.middle-container {
+  margin: 100px 0;
+}
+
+.profile-pic {
+  width: 180px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+@media (max-width: 900px) {
+  .profile-pic {
+    width: 140px;
+  }
+}
+
+.intro {
+  width: 60%;
+  margin: auto;
+}
+
+@media (max-width: 900px) {
+  .intro {
+    width: 90%;
+    margin: 20px auto;
+  }
+}
+
+.skills {
+  margin: 100px auto;
+}
+
+.skill-row {
+  width: 70%;
+  margin: 60px auto;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .skill-row {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .skill-row div {
+    text-align: center;
+    max-width: 100%;
+  }
+}
+
+.skill-row img.skill-img {
+  width: 220px;
+  border-radius: 10px;
+}
+
+@media (max-width: 500px) {
+  .skill-row img.skill-img {
+    width: 150px;
+  }
+}
+
+.resume-section {
+  margin: 60px auto;
+}
+
+.contact-me {
+  margin: 50px auto;
+  width: 70%;
+}
+
+.contact-message {
+  margin: 40px auto;
+  width: 60%;
+}
+
+@media (max-width: 900px) {
+  .contact-message {
+    width: 90%;
+    margin: 20px auto;
+  }
+}
+
+.btn {
+  background: #11cdd4;
+  background-image: linear-gradient(to bottom, #11cdd4, #11999e);
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+  color: #ffffff;
+  font-size: 18px;
+  padding: 10px 20px;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn:hover {
+  background-image: linear-gradient(to bottom, #30e3cb, #2bc4ad);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 14px rgba(0, 0, 0, 0.15);
+}
+
+.bottom-container {
+  background-color: #66bfbf;
+  padding: 30px 0 20px;
+}
+
+.footer-link {
+  color: #ffffff;
+  margin: 0 20px;
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+
+.footer-link:hover {
+  color: #eaf6f6;
+}
+
+.copyright {
+  color: #eaf6f6;
+  font-size: 0.9rem;
+  margin-top: 20px;
+}
+
+@media (max-width: 900px) {
+  h1 {
+    font-size: 3.5rem;
+  }
+
+  h2 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 500px) {
+  h1 {
+    font-size: 2.8rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .rainbow {
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 500px) {
+  .rainbow {
+    max-width: 220px;
+  }
+}
